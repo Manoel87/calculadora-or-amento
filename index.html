@@ -1,1 +1,156 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>Calculadora de Orçamento 081</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="logo">081<span>.</span> DIGITAL STUDIO<small>sites • lojas • cardápios • IA</small></div>
+  <a class="top-cta" href="https://wa.me/5581920026595?text=Ol%C3%A1!%20Vim%20pela%20calculadora%20de%20or%C3%A7amento%20e%20quero%20falar%20sobre%20um%20projeto." target="_blank" rel="noopener">WhatsApp <b>(81) 92002-6595</b></a>
+</header>
+
+<div class="wrap">
+  <section class="hero">
+    <span class="hero-badge"><i></i> Orçamento em menos de 1 minuto</span>
+    <h1>Quanto custa<br>o seu <em>site?</em></h1>
+    <p>Monte do seu jeito, veja o valor na hora e envie pra gente no WhatsApp. Sem compromisso — e a <strong style="color:#fff">prévia do seu projeto é gratuita</strong>.</p>
+    <div class="hero-meta">
+      <span>⚡ Resposta no mesmo dia</span>
+      <span>💳 Parcele no cartão</span>
+      <span>🎨 Prévia gratuita antes de fechar</span>
+    </div>
+  </section>
+
+  <div class="layout">
+    <main>
+      <!-- 1 PROJETO -->
+      <section class="section" id="step1">
+        <div class="section-head"><div class="step-num">1</div><div><h2>Que tipo de projeto você quer?</h2><p>Escolha o que mais combina com o seu negócio. Você pode adicionar recursos no próximo passo.</p></div></div>
+        <div class="projects" id="projects">
+          <button type="button" class="project" data-id="landing" data-price="600" data-name="Landing Page">
+            <span class="p-icon">🎯</span><h3>Landing Page</h3><p>Página única pra captar clientes, divulgar um serviço ou campanha e levar pro WhatsApp.</p>
+            <div class="price"><span>a partir de</span><strong>R$ 600</strong></div>
+          </button>
+          <button type="button" class="project" data-id="cardapio" data-price="950" data-name="Site + Cardápio Digital">
+            <span class="tag">Mais pedido</span>
+            <span class="p-icon">🍔</span><h3>Site + Cardápio Digital</h3><p>Pra hamburguerias, pizzarias e lanchonetes: cardápio online com pedido direto no WhatsApp.</p>
+            <div class="price"><span>a partir de</span><strong>R$ 950</strong></div>
+          </button>
+          <button type="button" class="project active" data-id="institucional" data-price="1000" data-name="Site Institucional">
+            <span class="p-icon">🏢</span><h3>Site Institucional</h3><p>Site completo da sua empresa com até 5 páginas: início, sobre, serviços, portfólio e contato.</p>
+            <div class="price"><span>a partir de</span><strong>R$ 1.000</strong></div>
+          </button>
+          <button type="button" class="project" data-id="loja" data-price="1200" data-name="Loja Virtual">
+            <span class="p-icon">🛍️</span><h3>Loja Virtual</h3><p>Catálogo de produtos, carrinho e pedidos pelo WhatsApp ou pagamento online.</p>
+            <div class="price"><span>a partir de</span><strong>R$ 1.200</strong></div>
+          </button>
+        </div>
+        <div class="range-row">
+          <label for="pages">Páginas extras <output id="pagesOut">0 páginas • R$ 0</output></label>
+          <input type="range" id="pages" min="0" max="10" step="1" value="0">
+          <div class="range-hint">Precisa de mais páginas além das inclusas? Cada página extra sai por R$ 150.</div>
+        </div>
+      </section>
+
+      <!-- 2 EXTRAS -->
+      <section class="section">
+        <div class="section-head"><div class="step-num">2</div><div><h2>Turbo pro seu projeto</h2><p>Marque só o que faz sentido pra você. Dá pra adicionar depois também.</p></div></div>
+        <div class="extras" id="extras">
+          <label class="extra"><input type="checkbox" value="450" data-name="Logo + Identidade Visual"><span class="e-main"><b>Logo + Identidade Visual</b><span>Logo profissional, cores e fontes da marca pra usar no site, Instagram e impressos.</span></span><span class="e-price">+ R$ 450</span></label>
+          <label class="extra"><input type="checkbox" value="890" data-name="Agente de IA no WhatsApp"><span class="e-main"><b>Agente de IA no WhatsApp</b><span>Atendente inteligente que responde seus clientes, organiza pedidos e não deixa ninguém no vácuo.</span></span><span class="e-price">+ R$ 890</span></label>
+          <label class="extra"><input type="checkbox" value="350" data-name="Sistema de Agendamento"><span class="e-main"><b>Sistema de Agendamento</b><span>Cliente marca horário sozinho pelo site — ideal pra clínicas, estética, barbearias e consultórios.</span></span><span class="e-price">+ R$ 350</span></label>
+          <label class="extra"><input type="checkbox" value="290" data-name="SEO + Google Empresas"><span class="e-main"><b>SEO + Google Empresas</b><span>Seu negócio aparecendo no Google e no Maps quando pesquisarem na sua região.</span></span><span class="e-price">+ R$ 290</span></label>
+          <label class="extra"><input type="checkbox" value="250" data-name="Textos Profissionais (Copywriting)"><span class="e-main"><b>Textos Profissionais</b><span>A gente escreve os textos do site por você, do jeito que vende — você só aprova.</span></span><span class="e-price">+ R$ 250</span></label>
+          <label class="extra"><input type="checkbox" value="300" data-name="Blog / Área de Notícias"><span class="e-main"><b>Blog / Notícias</b><span>Área pra publicar conteúdos e ser encontrado no Google por quem procura seu serviço.</span></span><span class="e-price">+ R$ 300</span></label>
+        </div>
+      </section>
+
+      <!-- 3 PRAZO E PAGAMENTO -->
+      <section class="section">
+        <div class="section-head"><div class="step-num">3</div><div><h2>Prazo e pagamento</h2><p>Precisa pra ontem? A gente acelera. Pagando à vista no Pix, você ganha 10% off.</p></div></div>
+        <p style="font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 10px">Prazo de entrega</p>
+        <div class="seg" id="deadlineSeg">
+          <button type="button" class="active" data-mult="1" data-name="Normal (10 a 15 dias úteis)"><b>Normal</b><span>10 a 15 dias úteis</span><em>Sem custo extra</em></button>
+          <button type="button" data-mult="1.2" data-name="Rápido (5 a 7 dias úteis)"><b>Rápido</b><span>5 a 7 dias úteis</span><em>+20% no projeto</em></button>
+          <button type="button" data-mult="1.4" data-name="Urgente (2 a 3 dias úteis)"><b>Urgente</b><span>2 a 3 dias úteis</span><em>+40% no projeto</em></button>
+        </div>
+        <p style="font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:20px 0 10px">Como prefere pagar?</p>
+        <div class="seg" id="paySeg" style="grid-template-columns:1fr 1fr">
+          <button type="button" class="active" data-disc="0.10" data-name="À vista no Pix (-10%)"><b>À vista no Pix</b><span>Pagamento único na entrega</span><em>-10% de desconto</em></button>
+          <button type="button" data-disc="0" data-name="Parcelado no cartão"><b>Parcelado no cartão</b><span>Em até 3x — entrada + parcelas</span><em>Sem desconto</em></button>
+        </div>
+
+        <p style="font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:20px 0 10px">Manutenção (opcional)</p>
+        <div class="extras">
+          <label class="extra"><input type="checkbox" id="maintenance" value="250"><span class="e-main"><b>Manutenção mensal</b><span>2 manutenções por mês inclusas: textos, fotos, preços e ajustes. Alteração avulsa sem plano sai em média R$ 150.</span></span><span class="e-price">R$ 250<small>/mês</small></span></label>
+        </div>
+      </section>
+
+      <!-- 4 DADOS -->
+      <section class="section">
+        <div class="section-head"><div class="step-num">4</div><div><h2>Pra quem é esse projeto?</h2><p>Só pra gente já te chamar pelo nome e montar sua prévia gratuita.</p></div></div>
+        <div class="inputs">
+          <div class="field"><label for="clientName">Seu nome</label><input id="clientName" type="text" placeholder="Ex.: Maria Silva" autocomplete="name"></div>
+          <div class="field"><label for="bizName">Nome do negócio</label><input id="bizName" type="text" placeholder="Ex.: Maria Doces, Clínica Sorria..."></div>
+          <div class="field"><label for="segment">Segmento</label>
+            <select id="segment">
+              <option value="">Selecione...</option>
+              <option>Hamburgueria / Lanchonete</option><option>Pizzaria / Restaurante</option><option>Clínica / Odontologia</option><option>Estética / Beleza</option><option>Loja / Moda</option><option>Saúde e Segurança do Trabalho</option><option>Energia Solar</option><option>Serviços / Consultoria</option><option>Outro</option>
+            </select>
+          </div>
+          <div class="field"><label for="city">Cidade / Estado</label><input id="city" type="text" placeholder="Ex.: Recife / PE"></div>
+        </div>
+      </section>
+
+      <div class="proof">
+        <h3>Quem já fez com a 081</h3>
+        <div class="proof-list">
+          <div><b>FHENIX Consultoria</b><span>Site institucional • SST</span></div>
+          <div><b>Hamburgueria 081</b><span>Site + cardápio digital</span></div>
+          <div><b>PH Imports</b><span>Loja virtual</span></div>
+          <div><b>Ateliê do Estofado</b><span>Site institucional</span></div>
+        </div>
+      </div>
+    </main>
+
+    <!-- SUMMARY -->
+    <aside class="summary" id="summary">
+      <div class="summary-top">
+        <p>Sua estimativa</p>
+        <div class="total" id="totalValue">R$ 1.000</div>
+        <div class="install" id="installText">Calculando...</div>
+      </div>
+      <div class="breakdown" id="breakdown"></div>
+      <div class="monthly" id="monthlyBox" style="display:none">+ <b>R$ 250/mês</b> de manutenção — 2 manutenções inclusas por mês. Sem fidelidade, cancele quando quiser.</div>
+      <div class="summary-actions">
+        <a class="btn-wa" id="waBtn" href="#" target="_blank" rel="noopener">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.4zM12 22a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A10 10 0 1 1 12 22zm0-21.8C5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.7A11.6 11.6 0 0 0 12 23.8c6.5 0 11.8-5.3 11.8-11.8S18.5.2 12 .2z"/></svg>
+          Enviar e pedir prévia gratuita
+        </a>
+        <button class="btn-ghost" id="copyBtn" type="button">Copiar resumo do orçamento</button>
+        <p class="free-note">Valor <b>estimado</b> pela calculadora. O orçamento final é confirmado no WhatsApp após a <b>prévia gratuita</b> — sem compromisso.</p>
+      </div>
+    </aside>
+  </div>
+
+  <p class="footer">081 Digital Studio — sites, lojas virtuais, cardápios digitais e agentes de IA.<br>Atendimento pelo WhatsApp (81) 92002-6595 • Instagram @081digitalstudio</p>
+</div>
+
+<div class="sticky-mobile">
+  <div><small>Total estimado</small><strong id="stickyTotal">R$ 1.000</strong></div>
+  <a id="stickyWa" href="#" target="_blank" rel="noopener">Pedir prévia →</a>
+</div>
+<div class="toast" id="toast">Resumo copiado!</div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
